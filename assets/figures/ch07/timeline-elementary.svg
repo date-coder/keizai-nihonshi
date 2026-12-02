@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" font-family="'Yu Gothic','Meiryo','Hiragino Sans',sans-serif">
+  <title>昭和のはじめから戦争の終わりへの絵年表(小学生版)</title>
+  <rect width="760" height="300" fill="#fcfcfb"/>
+  <text x="20" y="32" font-size="20" font-weight="bold" fill="#0b0b0b">昭和のはじめから戦争の終わりへ</text>
+  <text x="740" y="32" font-size="11" fill="#52514e" text-anchor="end">※ 間かくは時間の長さとおなじではありません</text>
+  <rect x="30" y="140" width="703" height="20" rx="4" fill="#e9e1d3"/>
+  <text x="382" y="154" font-size="10" fill="#52514e" text-anchor="middle">昭和時代(戦前・戦中)</text>
+  <polygon points="735,140 753,150 735,160" fill="#e9e1d3"/>
+  <g font-size="13" fill="#0b0b0b" text-anchor="middle">
+    <circle cx="60" cy="150" r="7" fill="#b47a00"/><line x1="60" y1="143" x2="60" y2="100" stroke="#b47a00" stroke-width="1.5"/><rect x="8" y="52" width="139" height="48" rx="6" fill="#f4ebd9" stroke="#b47a00"/><text x="78" y="71" font-weight="bold">1927年</text><text x="78" y="90">銀行がつぎつぎ休む</text>
+    <circle cx="152" cy="150" r="7" fill="#b47a00"/><line x1="152" y1="157" x2="152" y2="200" stroke="#b47a00" stroke-width="1.5"/><rect x="115" y="200" width="74" height="48" rx="6" fill="#f4ebd9" stroke="#b47a00"/><text x="152" y="219" font-weight="bold">1929年</text><text x="152" y="238">世界恐慌</text>
+    <circle cx="244" cy="150" r="7" fill="#e34948"/><line x1="244" y1="143" x2="244" y2="100" stroke="#e34948" stroke-width="1.5"/><rect x="207" y="52" width="74" height="48" rx="6" fill="#fbe4e4" stroke="#e34948"/><text x="244" y="71" font-weight="bold">1931年</text><text x="244" y="90">満州事変</text>
+    <circle cx="336" cy="150" r="7" fill="#8a3b12"/><line x1="336" y1="157" x2="336" y2="200" stroke="#8a3b12" stroke-width="1.5"/><rect x="293" y="200" width="87" height="48" rx="6" fill="#ede2db" stroke="#8a3b12"/><text x="336" y="219" font-weight="bold">1934年</text><text x="336" y="238">東北の凶作</text>
+    <circle cx="429" cy="150" r="7" fill="#e34948"/><line x1="429" y1="143" x2="429" y2="100" stroke="#e34948" stroke-width="1.5"/><rect x="392" y="52" width="74" height="48" rx="6" fill="#fbe4e4" stroke="#e34948"/><text x="429" y="71" font-weight="bold">1937年</text><text x="429" y="90">日中戦争</text>
+    <circle cx="521" cy="150" r="7" fill="#6250d6"/><line x1="521" y1="157" x2="521" y2="200" stroke="#6250d6" stroke-width="1.5"/><rect x="471" y="200" width="100" height="48" rx="6" fill="#e7e5f9" stroke="#6250d6"/><text x="521" y="219" font-weight="bold">1938年</text><text x="521" y="238">国家総動員法</text>
+    <circle cx="613" cy="150" r="7" fill="#e34948"/><line x1="613" y1="143" x2="613" y2="100" stroke="#e34948" stroke-width="1.5"/><rect x="570" y="52" width="87" height="48" rx="6" fill="#fbe4e4" stroke="#e34948"/><text x="614" y="71" font-weight="bold">1941年</text><text x="614" y="90">太平洋戦争</text>
+    <circle cx="705" cy="150" r="7" fill="#e34948"/><line x1="705" y1="157" x2="705" y2="200" stroke="#e34948" stroke-width="1.5"/><rect x="652" y="200" width="100" height="48" rx="6" fill="#fbe4e4" stroke="#e34948"/><text x="702" y="219" font-weight="bold">1945年</text><text x="702" y="238">戦争が終わる</text>
+  </g>
+  <g font-size="11" fill="#52514e">
+    <rect x="20" y="270" width="10" height="10" fill="#b47a00"/><text x="34" y="279">お金と景気</text>
+    <rect x="111" y="270" width="10" height="10" fill="#8a3b12"/><text x="125" y="279">くらし</text>
+    <rect x="180" y="270" width="10" height="10" fill="#6250d6"/><text x="194" y="279">国のしくみ</text>
+    <rect x="271" y="270" width="10" height="10" fill="#e34948"/><text x="285" y="279">戦争</text>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" font-family="'Yu Gothic','Meiryo','Hiragino Sans',sans-serif">
+  <title>戦国時代から江戸時代のはじめへの絵年表(小学生版)</title>
+  <rect width="760" height="300" fill="#fcfcfb"/>
+  <text x="20" y="32" font-size="20" font-weight="bold" fill="#0b0b0b">戦国時代から江戸時代のはじめへ</text>
+  <text x="740" y="32" font-size="11" fill="#52514e" text-anchor="end">※ 間かくは時間の長さとおなじではありません</text>
+  <rect x="30" y="140" width="154" height="20" rx="4" fill="#e9e1d3"/>
+  <text x="102" y="155" font-size="12" fill="#52514e" text-anchor="middle">戦国時代</text>
+  <rect x="186" y="140" width="481" height="20" rx="4" fill="#fbeccd"/>
+  <text x="603" y="154" font-size="10" fill="#52514e" text-anchor="middle">安土桃山時代</text>
+  <rect x="669" y="140" width="64" height="20" rx="4" fill="#dfeed4"/>
+  <text x="702" y="155" font-size="12" fill="#52514e" text-anchor="middle">江戸時代</text>
+  <polygon points="735,140 753,150 735,160" fill="#dfeed4"/>
+  <g font-size="13" fill="#0b0b0b" text-anchor="middle">
+    <circle cx="60" cy="150" r="7" fill="#6250d6"/><line x1="60" y1="143" x2="60" y2="100" stroke="#6250d6" stroke-width="1.5"/><rect x="10" y="52" width="100" height="48" rx="6" fill="#e7e5f9" stroke="#6250d6"/><text x="60" y="71" font-weight="bold">1543年</text><text x="60" y="90">鉄砲が伝わる</text>
+    <circle cx="144" cy="150" r="7" fill="#6250d6"/><line x1="144" y1="157" x2="144" y2="200" stroke="#6250d6" stroke-width="1.5"/><rect x="75" y="200" width="139" height="48" rx="6" fill="#e7e5f9" stroke="#6250d6"/><text x="144" y="219" font-weight="bold">1549年</text><text x="144" y="238">キリスト教が伝わる</text>
+    <circle cx="227" cy="150" r="7" fill="#8a3b12"/><line x1="227" y1="143" x2="227" y2="100" stroke="#8a3b12" stroke-width="1.5"/><rect x="158" y="52" width="139" height="48" rx="6" fill="#ede2db" stroke="#8a3b12"/><text x="228" y="71" font-weight="bold">1573年</text><text x="228" y="90">室町幕府がほろびる</text>
+    <circle cx="311" cy="150" r="7" fill="#b47a00"/><line x1="311" y1="157" x2="311" y2="200" stroke="#b47a00" stroke-width="1.5"/><rect x="268" y="200" width="87" height="48" rx="6" fill="#f4ebd9" stroke="#b47a00"/><text x="312" y="219" font-weight="bold">1577年</text><text x="312" y="238">安土の楽市</text>
+    <circle cx="394" cy="150" r="7" fill="#4f7a28"/><line x1="394" y1="143" x2="394" y2="100" stroke="#4f7a28" stroke-width="1.5"/><rect x="325" y="52" width="139" height="48" rx="6" fill="#e5ebdf" stroke="#4f7a28"/><text x="394" y="71" font-weight="bold">1582年</text><text x="394" y="90">田畑の検地が始まる</text>
+    <circle cx="478" cy="150" r="7" fill="#4f7a28"/><line x1="478" y1="157" x2="478" y2="200" stroke="#4f7a28" stroke-width="1.5"/><rect x="445" y="200" width="66" height="48" rx="6" fill="#e5ebdf" stroke="#4f7a28"/><text x="478" y="219" font-weight="bold">1588年</text><text x="478" y="238">刀狩</text>
+    <circle cx="561" cy="150" r="7" fill="#e34948"/><line x1="561" y1="143" x2="561" y2="100" stroke="#e34948" stroke-width="1.5"/><rect x="505" y="52" width="113" height="48" rx="6" fill="#fbe4e4" stroke="#e34948"/><text x="562" y="71" font-weight="bold">1592年</text><text x="562" y="90">朝鮮に兵を送る</text>
+    <circle cx="645" cy="150" r="7" fill="#e34948"/><line x1="645" y1="157" x2="645" y2="200" stroke="#e34948" stroke-width="1.5"/><rect x="595" y="200" width="100" height="48" rx="6" fill="#fbe4e4" stroke="#e34948"/><text x="645" y="219" font-weight="bold">1600年</text><text x="645" y="238">関ヶ原の戦い</text>
+  </g>
+  <g font-size="11" fill="#52514e">
+    <rect x="20" y="270" width="10" height="10" fill="#6250d6"/><text x="34" y="279">外国とのつながり</text>
+    <rect x="144" y="270" width="10" height="10" fill="#8a3b12"/><text x="158" y="279">天下統一</text>
+    <rect x="224" y="270" width="10" height="10" fill="#b47a00"/><text x="238" y="279">商売</text>
+    <rect x="282" y="270" width="10" height="10" fill="#4f7a28"/><text x="296" y="279">土地と身分</text>
+    <rect x="373" y="270" width="10" height="10" fill="#e34948"/><text x="387" y="279">戦い</text>
+  </g>
+</svg>

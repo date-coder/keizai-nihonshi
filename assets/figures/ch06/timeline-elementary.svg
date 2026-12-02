@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" font-family="'Yu Gothic','Meiryo','Hiragino Sans',sans-serif">
+  <title>明治時代から大正時代への絵年表(小学生版)</title>
+  <rect width="760" height="300" fill="#fcfcfb"/>
+  <text x="20" y="32" font-size="20" font-weight="bold" fill="#0b0b0b">明治時代から大正時代へ</text>
+  <text x="740" y="32" font-size="11" fill="#52514e" text-anchor="end">※ 間かくは時間の長さとおなじではありません</text>
+  <rect x="30" y="140" width="535" height="20" rx="4" fill="#e6ecf5"/>
+  <text x="382" y="155" font-size="12" fill="#52514e" text-anchor="middle">明治時代</text>
+  <rect x="567" y="140" width="166" height="20" rx="4" fill="#f3e3ee"/>
+  <text x="659" y="155" font-size="12" fill="#52514e" text-anchor="middle">大正時代</text>
+  <polygon points="735,140 753,150 735,160" fill="#f3e3ee"/>
+  <g font-size="13" fill="#0b0b0b" text-anchor="middle">
+    <circle cx="60" cy="150" r="7" fill="#6250d6"/><line x1="60" y1="143" x2="60" y2="100" stroke="#6250d6" stroke-width="1.5"/><rect x="8" y="52" width="139" height="48" rx="6" fill="#e7e5f9" stroke="#6250d6"/><text x="78" y="71" font-weight="bold">1871年</text><text x="78" y="90">藩をやめて県をおく</text>
+    <circle cx="152" cy="150" r="7" fill="#1baf7a"/><line x1="152" y1="157" x2="152" y2="200" stroke="#1baf7a" stroke-width="1.5"/><rect x="109" y="200" width="87" height="48" rx="6" fill="#ddf3eb" stroke="#1baf7a"/><text x="152" y="219" font-weight="bold">1872年</text><text x="152" y="238">富岡製糸場</text>
+    <circle cx="244" cy="150" r="7" fill="#b47a00"/><line x1="244" y1="143" x2="244" y2="100" stroke="#b47a00" stroke-width="1.5"/><rect x="175" y="52" width="139" height="48" rx="6" fill="#f4ebd9" stroke="#b47a00"/><text x="244" y="71" font-weight="bold">1873年</text><text x="244" y="90">税をお金でおさめる</text>
+    <circle cx="336" cy="150" r="7" fill="#6250d6"/><line x1="336" y1="157" x2="336" y2="200" stroke="#6250d6" stroke-width="1.5"/><rect x="286" y="200" width="100" height="48" rx="6" fill="#e7e5f9" stroke="#6250d6"/><text x="336" y="219" font-weight="bold">1889年</text><text x="336" y="238">憲法ができる</text>
+    <circle cx="429" cy="150" r="7" fill="#e34948"/><line x1="429" y1="143" x2="429" y2="100" stroke="#e34948" stroke-width="1.5"/><rect x="392" y="52" width="74" height="48" rx="6" fill="#fbe4e4" stroke="#e34948"/><text x="429" y="71" font-weight="bold">1894年</text><text x="429" y="90">日清戦争</text>
+    <circle cx="521" cy="150" r="7" fill="#e34948"/><line x1="521" y1="157" x2="521" y2="200" stroke="#e34948" stroke-width="1.5"/><rect x="484" y="200" width="74" height="48" rx="6" fill="#fbe4e4" stroke="#e34948"/><text x="521" y="219" font-weight="bold">1904年</text><text x="521" y="238">日露戦争</text>
+    <circle cx="613" cy="150" r="7" fill="#8a3b12"/><line x1="613" y1="143" x2="613" y2="100" stroke="#8a3b12" stroke-width="1.5"/><rect x="570" y="52" width="87" height="48" rx="6" fill="#ede2db" stroke="#8a3b12"/><text x="614" y="71" font-weight="bold">1918年</text><text x="614" y="90">米そうどう</text>
+    <circle cx="705" cy="150" r="7" fill="#8a3b12"/><line x1="705" y1="157" x2="705" y2="200" stroke="#8a3b12" stroke-width="1.5"/><rect x="662" y="200" width="87" height="48" rx="6" fill="#ede2db" stroke="#8a3b12"/><text x="706" y="219" font-weight="bold">1923年</text><text x="706" y="238">関東大震災</text>
+  </g>
+  <g font-size="11" fill="#52514e">
+    <rect x="20" y="270" width="10" height="10" fill="#6250d6"/><text x="34" y="279">国のしくみ</text>
+    <rect x="111" y="270" width="10" height="10" fill="#1baf7a"/><text x="125" y="279">工業</text>
+    <rect x="169" y="270" width="10" height="10" fill="#b47a00"/><text x="183" y="279">税</text>
+    <rect x="216" y="270" width="10" height="10" fill="#e34948"/><text x="230" y="279">戦争</text>
+    <rect x="274" y="270" width="10" height="10" fill="#8a3b12"/><text x="288" y="279">くらし</text>
+  </g>
+</svg>

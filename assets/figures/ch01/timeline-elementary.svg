@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" font-family="'Yu Gothic','Meiryo','Hiragino Sans',sans-serif">
+  <title>縄文時代から弥生時代への絵年表(小学生版)</title>
+  <rect width="760" height="300" fill="#fcfcfb"/>
+  <text x="20" y="32" font-size="20" font-weight="bold" fill="#0b0b0b">縄文時代から弥生時代へ</text>
+  <text x="740" y="32" font-size="11" fill="#52514e" text-anchor="end">※ 間かくは時間の長さとおなじではありません</text>
+  <!-- 時代の帯 -->
+  <rect x="30" y="140" width="360" height="20" rx="4" fill="#e9e1d3"/>
+  <text x="210" y="155" font-size="12" fill="#52514e" text-anchor="middle">縄文時代(1万年以上つづいた)</text>
+  <rect x="392" y="140" width="340" height="20" rx="4" fill="#dfeed4"/>
+  <text x="562" y="155" font-size="12" fill="#52514e" text-anchor="middle">弥生時代</text>
+  <polygon points="732,140 750,150 732,160" fill="#dfeed4"/>
+  <g font-size="13" fill="#0b0b0b" text-anchor="middle">
+    <circle cx="90" cy="150" r="7" fill="#8a3b12"/>
+    <line x1="90" y1="143" x2="90" y2="100" stroke="#8a3b12" stroke-width="1.5"/>
+    <rect x="22" y="52" width="136" height="48" rx="6" fill="#f3e8df" stroke="#8a3b12"/>
+    <text x="90" y="71" font-weight="bold">1万5000年以上前</text><text x="90" y="90">土器を作りはじめる</text>
+
+    <circle cx="290" cy="150" r="7" fill="#8a3b12"/>
+    <line x1="290" y1="157" x2="290" y2="200" stroke="#8a3b12" stroke-width="1.5"/>
+    <rect x="214" y="200" width="152" height="48" rx="6" fill="#f3e8df" stroke="#8a3b12"/>
+    <text x="290" y="219" font-weight="bold">約5000年前</text><text x="290" y="238">三内丸山の大きな村</text>
+
+    <circle cx="420" cy="150" r="7" fill="#4f7a28"/>
+    <line x1="420" y1="143" x2="420" y2="100" stroke="#4f7a28" stroke-width="1.5"/>
+    <rect x="344" y="52" width="152" height="48" rx="6" fill="#eef5e6" stroke="#4f7a28"/>
+    <text x="420" y="71" font-weight="bold">2000年以上前</text><text x="420" y="90">お米づくりが伝わる</text>
+
+    <circle cx="530" cy="150" r="7" fill="#e34948"/>
+    <line x1="530" y1="157" x2="530" y2="200" stroke="#e34948" stroke-width="1.5"/>
+    <rect x="446" y="200" width="168" height="48" rx="6" fill="#fbe4e4" stroke="#e34948"/>
+    <text x="530" y="219" font-weight="bold">約2000年前</text><text x="530" y="238">村が堀と柵でかこまれる</text>
+
+    <circle cx="610" cy="150" r="7" fill="#b47a00"/>
+    <line x1="610" y1="143" x2="610" y2="100" stroke="#b47a00" stroke-width="1.5"/>
+    <rect x="520" y="52" width="150" height="48" rx="6" fill="#fdf3dc" stroke="#b47a00"/>
+    <text x="595" y="71" font-weight="bold">57年</text><text x="595" y="90">奴国の王が金印をもらう</text>
+
+    <circle cx="700" cy="150" r="7" fill="#6250d6"/>
+    <line x1="700" y1="157" x2="700" y2="200" stroke="#6250d6" stroke-width="1.5"/>
+    <rect x="626" y="200" width="130" height="48" rx="6" fill="#ece9fa" stroke="#6250d6"/>
+    <text x="691" y="219" font-weight="bold">3世紀なかごろ</text><text x="691" y="238">卑弥呼が使いを送る</text>
+  </g>
+  <g font-size="11" fill="#52514e">
+    <rect x="20" y="270" width="10" height="10" fill="#8a3b12"/><text x="34" y="279">縄文のくらし</text>
+    <rect x="120" y="270" width="10" height="10" fill="#4f7a28"/><text x="134" y="279">お米づくり</text>
+    <rect x="210" y="270" width="10" height="10" fill="#e34948"/><text x="224" y="279">争い</text>
+    <rect x="260" y="270" width="10" height="10" fill="#b47a00"/><text x="274" y="279">中国とのつながり</text>
+    <rect x="380" y="270" width="10" height="10" fill="#6250d6"/><text x="394" y="279">クニの王</text>
+  </g>
+</svg>

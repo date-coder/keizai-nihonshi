@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" font-family="'Yu Gothic','Meiryo','Hiragino Sans',sans-serif">
+  <title>戦後から今への絵年表(小学生版)</title>
+  <rect width="760" height="300" fill="#fcfcfb"/>
+  <text x="20" y="32" font-size="20" font-weight="bold" fill="#0b0b0b">戦後から今へ</text>
+  <text x="740" y="32" font-size="11" fill="#52514e" text-anchor="end">※ 間かくは時間の長さとおなじではありません</text>
+  <rect x="30" y="140" width="404" height="20" rx="4" fill="#e6ecf5"/>
+  <text x="269" y="154" font-size="10" fill="#52514e" text-anchor="middle">昭和時代(戦後)</text>
+  <rect x="436" y="140" width="231" height="20" rx="4" fill="#dfeed4"/>
+  <text x="603" y="155" font-size="12" fill="#52514e" text-anchor="middle">平成時代</text>
+  <rect x="669" y="140" width="64" height="20" rx="4" fill="#fbeccd"/>
+  <text x="702" y="155" font-size="12" fill="#52514e" text-anchor="middle">令和</text>
+  <polygon points="735,140 753,150 735,160" fill="#fbeccd"/>
+  <g font-size="13" fill="#0b0b0b" text-anchor="middle">
+    <circle cx="60" cy="150" r="7" fill="#6250d6"/><line x1="60" y1="143" x2="60" y2="100" stroke="#6250d6" stroke-width="1.5"/><rect x="17" y="52" width="87" height="48" rx="6" fill="#e7e5f9" stroke="#6250d6"/><text x="60" y="71" font-weight="bold">1946年</text><text x="60" y="90">日本国憲法</text>
+    <circle cx="144" cy="150" r="7" fill="#6250d6"/><line x1="144" y1="157" x2="144" y2="200" stroke="#6250d6" stroke-width="1.5"/><rect x="107" y="200" width="74" height="48" rx="6" fill="#e7e5f9" stroke="#6250d6"/><text x="144" y="219" font-weight="bold">1951年</text><text x="144" y="238">平和条約</text>
+    <circle cx="227" cy="150" r="7" fill="#1baf7a"/><line x1="227" y1="143" x2="227" y2="100" stroke="#1baf7a" stroke-width="1.5"/><rect x="164" y="52" width="126" height="48" rx="6" fill="#ddf3eb" stroke="#1baf7a"/><text x="227" y="71" font-weight="bold">1964年</text><text x="227" y="90">東京オリンピック</text>
+    <circle cx="311" cy="150" r="7" fill="#b47a00"/><line x1="311" y1="157" x2="311" y2="200" stroke="#b47a00" stroke-width="1.5"/><rect x="274" y="200" width="74" height="48" rx="6" fill="#f4ebd9" stroke="#b47a00"/><text x="311" y="219" font-weight="bold">1973年</text><text x="311" y="238">石油危機</text>
+    <circle cx="394" cy="150" r="7" fill="#b47a00"/><line x1="394" y1="143" x2="394" y2="100" stroke="#b47a00" stroke-width="1.5"/><rect x="342" y="52" width="105" height="48" rx="6" fill="#f4ebd9" stroke="#b47a00"/><text x="394" y="71" font-weight="bold">1980年代後半</text><text x="394" y="90">バブル景気</text>
+    <circle cx="478" cy="150" r="7" fill="#b47a00"/><line x1="478" y1="157" x2="478" y2="200" stroke="#b47a00" stroke-width="1.5"/><rect x="415" y="200" width="126" height="48" rx="6" fill="#f4ebd9" stroke="#b47a00"/><text x="478" y="219" font-weight="bold">1990年代</text><text x="478" y="238">バブルがはじける</text>
+    <circle cx="561" cy="150" r="7" fill="#b47a00"/><line x1="561" y1="143" x2="561" y2="100" stroke="#b47a00" stroke-width="1.5"/><rect x="505" y="52" width="113" height="48" rx="6" fill="#f4ebd9" stroke="#b47a00"/><text x="562" y="71" font-weight="bold">2008年</text><text x="562" y="90">世界の金融危機</text>
+    <circle cx="645" cy="150" r="7" fill="#1baf7a"/><line x1="645" y1="157" x2="645" y2="200" stroke="#1baf7a" stroke-width="1.5"/><rect x="595" y="200" width="100" height="48" rx="6" fill="#ddf3eb" stroke="#1baf7a"/><text x="645" y="219" font-weight="bold">2011年</text><text x="645" y="238">東日本大震災</text>
+  </g>
+  <g font-size="11" fill="#52514e">
+    <rect x="20" y="270" width="10" height="10" fill="#6250d6"/><text x="34" y="279">国のしくみ</text>
+    <rect x="111" y="270" width="10" height="10" fill="#1baf7a"/><text x="125" y="279">くらし</text>
+    <rect x="180" y="270" width="10" height="10" fill="#b47a00"/><text x="194" y="279">お金と景気</text>
+  </g>
+</svg>
